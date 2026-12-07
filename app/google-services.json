@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "300834904098",
+    "project_id": "recursos-14652",
+    "storage_bucket": "recursos-14652.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300834904098:android:beb2c5dc450f968a9ad27b",
+        "android_client_info": {
+          "package_name": "mz.meusrecursos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALp130qMcn57Rh1bhy_MCj4qT8NakJcbE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
